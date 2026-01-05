@@ -1,0 +1,20 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Design UI",
+      "description": "Create wireframes",
+      "status": "Todo",
+      "createdAt": "2025-01-01",
+      "updatedAt": "2025-01-01"
+    },
+    {
+      "id": "2",
+      "title": "Setup Backend",
+      "description": "Spring Boot APIs",
+      "status": "In Progress",
+      "createdAt": "2025-01-02",
+      "updatedAt": "2025-01-02"
+    }
+  ]
+}
